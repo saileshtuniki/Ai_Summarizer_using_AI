@@ -13,11 +13,11 @@ A simple and modern React frontend for the AI Content Summarizer app. Users can 
 ## Screenshots
 
 
-<!-- ![Landing Page](/frontend/ai-summarizer-ui/public/screenshots/landingpage.png) -->
-<!-- ![Login Page](/frontend/ai-summarizer-ui/public/screenshots/loginpage.png) -->
-<!-- ![Summary Result Page](/frontend/ai-summarizer-ui/public/screenshots/summary-ss-1.png) -->
-<!-- ![URL-1 Result Page](/frontend/ai-summarizer-ui/public/screenshots/url-ss-1.png) -->
-<!-- ![URL-2 Result Page](/frontend/ai-summarizer-ui/public/screenshots/url-ss-2.png)-->
+![Landing Page](/frontend/ai-summarizer-ui/public/screenshots/landingpage.png)
+![Login Page](/frontend/ai-summarizer-ui/public/screenshots/loginpage.png)
+![Summary Result Page](/frontend/ai-summarizer-ui/public/screenshots/summary-ss-1.png)
+![URL-1 Result Page](/frontend/ai-summarizer-ui/public/screenshots/url-ss-1.png)
+![URL-2 Result Page](/frontend/ai-summarizer-ui/public/screenshots/url-ss-2.png)
 
 ## Tech Stack
 
